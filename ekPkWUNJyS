@@ -1,0 +1,8 @@
+```python
+import random
+
+words = ["apple", "banana", "cherry", "orange", "grape"]
+random_word = random.choice(words)
+
+print("Randomly selected word:", random_word)
+```
